@@ -94,19 +94,19 @@
 
     {% if sidebar.CV %}
     <li class="user"><i class="fas fa-user"></i>
-      <a href="https://dorothylee1.github.io/assets/pdf/Shinhyung_Lee_CV_2026.12.pdf" target="_blank">{{ "CV" }}</a>
+      <a href="https://dorothylee1.github.io/assets/pdf/Shinhyung_Lee_CV_2026.12.pdf?v={{ site.time | date: "%s" }}" target="_blank">{{ "CV" }}</a>
     </li> 
     {% endif %}    
     
     {% if sidebar.Portfolio %}
     <li class="file-powerpoint"><i class="fas fa-file-powerpoint"></i>
-      <a href="https://dorothylee1.github.io/assets/pdf/Shinhyung_Lee_Portfolio_2026.12.pdf" target="_blank">{{ "Portfolio" }}</a>
+      <a href="https://dorothylee1.github.io/assets/pdf/Shinhyung_Lee_Portfolio_2026.12.pdf?v={{ site.time | date: "%s" }}" target="_blank">{{ "Portfolio" }}</a>
     </li>
     {% endif %} 
 
     {% if sidebar.Resume %}
     <li class="user"><i class="fas fa-file-powerpoint"></i>
-      <a href="https://dorothylee1.github.io/assets/pdf/Shinhyung_Lee_Resume_2026.12.pdf" target="_blank">{{ "Resume" }}</a>
+      <a href="https://dorothylee1.github.io/assets/pdf/Shinhyung_Lee_Resume_2026.12.pdf?v={{ site.time | date: "%s" }}" target="_blank">{{ "Resume" }}</a>
     </li>
     {% endif %}       
         
