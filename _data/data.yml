@@ -195,6 +195,14 @@ projects:
             - 리뷰 도구는 같은 그룹 후속 과제와 사내 타 프로젝트에서 재사용
             - [<u>포트폴리오 (Telta OS · 공기업 리더십 진단 · 조직문화진단)</u>](https://dorothylee1.github.io/assets/pdf/Shinhyung_Lee_Portfolio_2026.12.pdf)
 
+      - title: Telta AI | 고객 지원 사이트(support.telta.ai) 구축 및 AI 상담 연동
+        tagline: |
+            제품별·진단별 참여자/관리자 가이드, 매뉴얼, FAQ, 공지를 한 사이트로 통합 (2026.11 배포)
+        details: |
+            - 고객사별 참여 가이드 페이지에 참여 기한·담당자 정보를 넣은 PDF 생성 기능 포함
+            - 사이트 내용을 채널톡 AI 상담의 학습 자료로 연동
+            - [<u>Telta 고객 지원 사이트 (support.telta.ai)</u>](https://support.telta.ai/)
+
       - title: 클라썸(Telta AI) | Telta InterviewPro - 채용 면접 AI 도구 제품 기획 및 리포트 자동화 구현 
         tagline: | 
             역량 진단 루브릭 자산을 채용 인터뷰에 적용할 수 있음을 발견, PRD 작성·프로토타입 기획 주도.
