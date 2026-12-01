@@ -8,7 +8,7 @@ sidebar:
 
     # Profile information
     name: Shin Hyung Lee
-    tagline: AX Project Delivery Manager
+    tagline: Solution Engineer · AI Agent & Automation
     avatar: shinhyungpic.JPG  #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
 
     # Sidebar links
@@ -52,7 +52,7 @@ sidebar:
       - item: AI Transformation
         link:
             
-      - item: AX Management
+      - item: AI Agent Product
         link:        
 
 #       - item: <p align=right><br><br>Updated 31 Oct, 2021</p>
@@ -85,7 +85,7 @@ career-profile:
     summary: |
       <p>학부에서 경영학과 커뮤니케이션을 복수전공하고, <a href="https://btm.kaist.ac.kr/"><u>KAIST 기술경영대학원</u></a>에서  <a href="https://sites.google.com/view/q-marketinglab/"><u>퀀트 마케팅(Quantitative Marketing)</u></a>을 전공했습니다. 퀀트 마케팅은 시장을 데이터 기반으로 분석·모델링하여 비즈니스 임팩트를 예측하는 학문으로, 이 과정에서 데이터 기반 의사결정과 비즈니스 문제 해결에 깊은 관심을 갖게 되었습니다.</p>
       <p>졸업 후에는 <a href="https://www.kakaocorp.com/page/"><u>카카오</u></a> <a href="https://brunch.co.kr/@kakao-it"><u>정책팀 Researcher</u></a>로 근무하며, 대형 플랫폼 기업에서 다양한 이해관계자와 협업하고 복잡한 이슈를 구조화해 해결하는 경험을 쌓았습니다. 거시적인 기술·사업 트렌드를 살피는 과정에서 "AI는 단순한 기술이 아니라 업무 프로세스를 근본적으로 바꾸는 도구"라는 확신이 생겼고, 이를 실제 현장에서 직접 구현하고자 AI 기반 에듀테크/HR 사업을 운영하는 <a href="https://business.classum.com/"><u>CLASSUM</u></a>에 합류했습니다.</p>
-      <p>현재는 CLASSUM의 AI 기반 HR 컨설팅 솔루션 <a href="https://www.telta.ai/"><u>Telta</u></a>의 초기 멤버로, <a href="https://business.classum.com/blog/interview-dorothy"><u>Project Delivery Manager</u></a>로서 솔루션을 고도화하고 있습니다. 스킬 진단 설계부터 AI 채점, 리포트 자동화, 대시보드 구현까지 서비스의 전 과정을 직접 운영하고 설계합니다. 국내 4대 그룹 계열사 및 최대 공기업을 포함한 10여 개 엔터프라이즈 고객사에 누적 3,500명 이상의 진단을 오류 없이 딜리버리했으며, 신사업 론칭 8개월 만에 2자리 억대 매출 달성에 기여했습니다. 직접 기획한 채용 인터뷰 AI 도구 <a href="https://www.telta.ai/interview-pro"><u>Interview Pro</u></a>는 상용 제품으로 전환되어 출시 한 달 만에 가입자 200명을 돌파했습니다.</p>
+      <p>CLASSUM의 AI 기반 HR 컨설팅 솔루션 <a href="https://www.telta.ai/"><u>Telta</u></a>의 초기 멤버로 <a href="https://business.classum.com/blog/interview-dorothy"><u>Project Delivery Manager</u></a>를 거쳐, 현재는 CLASSUM에서 분사한 Telta AI의 Solution Engineer로 제품 기획과 도구 개발을 맡고 있습니다. 진단 설계부터 AI 채점, 리포트 자동화, 대시보드 구현까지 서비스의 전 과정을 운영하고 설계하며, 사람이 단계마다 연결하던 운영 업무를 AI 에이전트 기반 사내 운영 시스템 <b>Telta OS</b>로 전환해 SE·BD·PS 3개 직군이 함께 쓰고 있습니다. 국내 4대 그룹 계열사 및 국내 3대 에너지 공기업을 포함한 10여 개 엔터프라이즈 고객사에 누적 3,500명 이상의 진단을 오류 없이 딜리버리했으며, 신사업 론칭 8개월 만에 2자리 억대 매출 달성에 기여했습니다. 직접 기획한 채용 인터뷰 AI 도구 <a href="https://www.telta.ai/interview-pro"><u>Interview Pro</u></a>는 상용 제품으로 전환되어 출시 한 달 만에 가입자 200명을 돌파했습니다.</p>
       <p>저는 복잡한 엔터프라이즈 환경에서 고객의 문제를 직접 정의하고, 이를 자동화와 제품화로 연결해온 사람입니다. 고객사 요구를 기술 요구사항으로 번역하고, 없는 기능은 직접 만들어 딜리버리하며, 그 과정에서 도출된 로직이 실제 제품 기능으로 내재화되는 사이클을 반복해왔습니다. 제품팀·개발팀·HR 전문가·사업개발팀 사이에서 각 팀의 언어를 이해하고 조율하며, 고객사–파트너사–내부팀 간 3자 구조의 이해관계를 핸들링하는 커뮤니케이션을 직접 설계했습니다. 아이디어를 PRD로 만들고, PRD가 제품이 되고, 제품이 매출로 이어지는 전 과정을 현장에서 경험했습니다.</p>
       <p>AI 전환(AX) 시대에 기술과 비즈니스의 교차점에서 실질적인 문제를 해결하는 것이 저의 일이자 관심사입니다.</p>
            
@@ -103,11 +103,17 @@ education:
 
 
 experiences:
-    - role: Project Delivery (Automation) Manager
-      time: 2025.05 - Present
-      company: 클라썸 (Telta AI)
+    - role: Solution Engineer (제품 기획 및 도구 개발)
+      time: 2026.08 - Present
+      company: Telta AI (CLASSUM에서 분사)
       details: |
-        AI 기반 HR 역량 진단 솔루션을 엔터프라이즈 고객사에 end-to-end로 딜리버리하며 신사업을 고도화했음. 10여 개 대기업 고객사 누적 3,500명+ 진단 운영, 오류 0건. n8n 기반 자동화 파이프라인 구축으로 리포트 생성 시간 98% 단축. 신사업 론칭 8개월 만에 2자리 억대 매출 달성(직접 기여 18%). 직접 기획한 Interview Pro는 상용 제품으로 전환, 출시 1개월 만에 가입자 200명 돌파.
+        AI 에이전트 기반 사내 운영 시스템 Telta OS 기획·오픈(2026.11), SE·BD·PS 3개 직군 사용. 반복 작업은 AI 에이전트, 기준·예외 판단과 최종 확정은 담당자가 맡는 구조로 운영. 국내 3대 에너지 공기업 리더십 진단 운영 프로세스를 자동화 흐름으로 전환해 회차 처리 시간 약 5일 → 3시간. 30여 개 계열사 대기업 그룹 조직문화진단의 산출·검토·공개 기준 수립, 리포트 571건 공개.
+
+    - role: Project Delivery (Automation) Manager
+      time: 2025.05 - 2026.07
+      company: 클라썸 (CLASSUM)
+      details: |
+        AI 기반 HR 역량 진단 솔루션을 엔터프라이즈 고객사에 end-to-end로 딜리버리하며 신사업을 고도화했음. 10여 개 대기업 고객사 누적 3,500명+ 진단 운영, 오류 0건. n8n 기반 자동화 파이프라인 구축으로 리포트 생성 시간 단축(50부 기준 약 7시간 → 3분). 신사업 론칭 8개월 만에 2자리 억대 매출 달성(직접 기여 18%). 직접 기획한 Interview Pro는 상용 제품으로 전환, 출시 1개월 만에 가입자 200명 돌파.
         
     - role: Research Assistant
       time: 2024.06 - 2025.03
@@ -157,10 +163,38 @@ experiences:
 projects:
     title: Projects
     assignments:
+      - title: Telta AI | AI 에이전트 기반 운영 시스템 Telta OS 기획·운영
+        tagline: |
+            진단 자료·기준·수정 이력이 개인별로 분산되고, 작업자마다 AI 결과 품질이 달라지는 문제를 과제로 정의. 팀 아카이브를 먼저 운영해 사용을 확인(2주간 변경 기록 95건 중 75건 동료 작성)한 뒤 AI 에이전트 기반 운영 시스템으로 확장.
+        details: |
+            - 자료 탐색 → 기준 연결 → 작업 준비 → 제작·실행 → 검사·수정 → 확정·전달 단계별로 OS·AI 에이전트·담당자 역할 분담 설계, 데이터 구조는 개발자와 공동 설계
+            - 2026년 11월 말 오픈 후 AI 에이전트 운영 중, SE·BD·PS 3개 직군이 Claude MCP 연동으로 사용
+            - 프로젝트 데이터 조회·고객 회신 초안 작성·프리셋 변경 이력 기록을 OS 내 처리
+            - HTML → PDF·PPT 변환, 한→영 번역 등 공용 에셋을 OS에 등록해 전 직군 공통 지침으로 운영
+
+      - title: Telta AI | 국내 3대 에너지 공기업 리더십 진단 운영 프로세스 전환
+        tagline: |
+            녹음 메일 수신 → 4명 수작업 전사 → 슬라이드 기반 리포트 제작 → 수작업 검수 → PDF 메일 발송으로 이어지던 운영을 하나의 자동화 흐름으로 전환.
+        details: |
+            - 녹음 업로드 → STT·화자 판정 → AI 채점 → 점수 계산 → 리포트·원장 기록 → 회차 확정 → 시스템 업로드
+            - 누적 951명 데이터 분석, 고객과 점수 산정 기준 및 2025년 자료 소급 적용 합의, 점수 데이터를 누적 원장 하나로 단일화
+            - 회차 처리 시간 약 5일 → 3시간, 회차당 AI 채점 비용 약 70% 절감
+            - 담당 직급 3직급 → 1·2·3직급 확대, 2025년 이후 누적 계약 약 2억 원, 2027년 계약 체결
+
+      - title: Telta AI | 대기업 그룹 조직문화진단 산출·검토·공개 기준 수립
+        tagline: |
+            30여 개 계열사, 대상 29,144명 진단. 계열사별로 상이한 데이터 기준과 수시로 바뀌는 검토·열람 요구를 사전 기준과 도구로 정리 (팀 프로젝트 내 데이터·리포트 생산 및 고객 협의 담당).
+        details: |
+            - 계열사 담당자용 조직구조 확인 도구 배포, 확인 요청 4건·입사경로 분류 초안 제시 후 고객 결정
+            - 리포트·엑셀 리뷰 도구 기획·개발, 위치 지정 수정 요청과 반영 여부 추적
+            - 계정 유형별 열람 범위 서면 확정 후 리포트 571건·조직별 대시보드 약 585개 공개, 인원 불일치 0건
+            - 리뷰 도구는 같은 그룹 후속 과제와 사내 타 프로젝트에서 재사용
+            - [<u>포트폴리오 (Telta OS · 공기업 리더십 진단 · 조직문화진단)</u>](https://dorothylee1.github.io/assets/pdf/Shinhyung_Lee_Portfolio_2026.12.pdf)
+
       - title: 클라썸(Telta AI) | Telta InterviewPro - 채용 면접 AI 도구 제품 기획 및 리포트 자동화 구현 
         tagline: | 
             역량 진단 루브릭 자산을 채용 인터뷰에 적용할 수 있음을 발견, PRD 작성·프로토타입 기획 주도.
-            실시간 STT → LLM 화자 분리 → 루브릭 채점 → HTML 렌더링 → PDF 변환 파이프라인 설계. 음성 미저장 프라이버시 설계 반영. 사내 최초 n8n 자동화 파이프라인 구축 — 면접 종료 후 5분 내 리포트 생성.
+            실시간 STT → LLM 화자 분리 → 루브릭 채점 → HTML 렌더링 → PDF 변환 파이프라인 설계. 음성 미저장 프라이버시 설계 반영. n8n 자동화 파이프라인 구축 — 면접 종료 후 5분 내 리포트 생성.
             프로토타입 상용 제품 전환 · 출시 1개월 만에 가입자 200명 돌파 · n8n 구조 이후 다수 프로젝트 자동화 표준으로 채택.
             
         details: |
@@ -184,8 +218,8 @@ projects:
             진단 유형별로 루브릭·채점·리포트 파이프라인을 표준화하고, 고도화된 구조를 이후 프로젝트에 재적용하는 방식으로 품질과 속도를 동시에 높여왔음.
             
         details: |
-            - 국내 최대 공기업 리더십센터 · 300명+, 2,000부+ · 월 1천만원+ 리커링 · 본사 강연 초청. 28개 루브릭 설계 (~5만 줄), AI 모델 간 편차 통계 검증. n8n 파이프라인으로 50명 리포트 5분 내 생성. 누적 DB화·대시보드 제품 탑재.
-            - 국내 최대 공기업 인재육성실 · 200~300명 · 5억 원 입찰 수주 기여. 3단계 QA 파이프라인 직접 설계 (Rule-based → LLM-as-a-Judge → Vision LLM Cross-validation). 리포트 완결성 99.9% 달성. 실제 운영 시나리오 데모 제작 후 입찰 수주에 직접 기여.
+            - 국내 3대 에너지 공기업 리더십센터 · 300명+, 2,000부+ · 월 1천만원+ 리커링 · 본사 강연 초청. 28개 루브릭 설계 (~5만 줄), AI 모델 간 편차 통계 검증. n8n 파이프라인으로 50명 리포트 5분 내 생성. 누적 DB화·대시보드 제품 탑재.
+            - 국내 3대 에너지 공기업 인재육성실 · 200~300명 · 5억 원 입찰 수주 기여. 3단계 QA 파이프라인 직접 설계 (Rule-based → LLM-as-a-Judge → Vision LLM Cross-validation). 반복 검사는 자동화하고 최종 승인·예외 판단은 담당자가 하도록 구분. 실제 운영 시나리오 데모 제작 후 입찰 수주에 직접 기여.
             - 국내 대기업 그룹 연수원 신임 임원 · 147명, 300건. 임원급 인사 의사결정 직결 — Apps Script 자동 매핑→PDF 파이프라인 구축. 코치 1인 1일/건 → 147명 전원 2일 내 딜리버리. 인당 제작 시간 99% 단축.
             - [<u>중간관리자(팀장) 결과 리포트 예시</u>](https://drive.google.com/file/d/11i-b1c3EskSbnMUJX-NIp1bCPrDqwUHD/view?usp=sharing)
     
@@ -243,7 +277,6 @@ publications:
         authors: KAIST 경영대학
         conference: 13개 팀 중 대상 수상. PM으로서 전공이 다른 팀원들의 강점을 살린 역할 재조정을 주도했음. C-level 임원 인터뷰와 300건 이상의 문헌 분석을 통해 고피자의 DX 성과를 정량화했으며, 초기 투자 비용 3천만원 절감, 인건비·교육비·손실률 50% 절감 수치를 도출했음. VRINE 모델, 전후방통합 모델을 적용해 글로벌 진출 전략을 분석한 결과물은 이후 KAIST 기술경영 강좌의 DX 전략 학습 교재로 채택됐음.
       - title: <u>[최우수상] 세종컨설팅그룹 체인베스트 대학생 토큰 기획 공모전</u>
-        link: "assets/pdf/The Effect of Intellectual Property-Based Startups on Employment.pdf"
         authors: 세종컨설팅그룹
         conference: 최우수상 수상. NFT 시장이 일시적 열풍을 넘어 실질적 투자 구조로 확장될 수 있는 방안을 제시했음. NFT 조각화 기능과 DeFi의 이자 배당 구조를 결합하여, 고가 NFT를 여러 조각으로 분할하고 예치 시 플랫폼 수익 기반의 이자를 배당하는 투자형 구조를 설계했음. 재판매 수익을 조각 보유자에게 비율 배분하고, 거래 수수료·광고·렌탈 등 플랫폼 수익모델과 연계하는 구조로 유동성과 투자 가치를 동시에 확보했음. NFT 투자자 그룹 대상 수익 창출형 메시지 전략과 Web3 입문자 대상 온보딩 캠페인을 설계하고, 인플루언서 기반 콘텐츠 마케팅 전략을 종합 제안했음. 기술 구조를 시장성과 연결하는 기획 역량을 실전에서 검증했음.
       - title: <u>[1위] CGNTV OTT 플랫폼 콘텐츠 기획 및 IMC 캠페인 제안 공모전</u>
